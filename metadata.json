@@ -1,0 +1,8 @@
+
+{
+  "name": "Made You A Mixtape Podcast",
+  "description": "A professional website for the music podcast exploring the architecture of sound across Rock, Soul, and Big Band eras.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
